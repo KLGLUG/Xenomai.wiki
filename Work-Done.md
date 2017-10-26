@@ -1,9 +1,9 @@
 Work done:
       
-Linux source file installation
-Customization of Linux Kernel 
-Configuration of kernel file
-Kernel compilation
+1.Linux source file installation
+2.Customization of Linux Kernel 
+3.Configuration of kernel file
+4.Kernel compilation
     
 ---->Linux source file installation:
     
